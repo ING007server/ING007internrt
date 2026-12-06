@@ -1,7 +1,8 @@
 #profile-title: ING007 VPN (Private)
 #profile-update-interval: 12
-#announce: Версия 532 | 31 конфигов | 2026-12-06 15:16:22
+#announce: Версия 533 | 32 конфигов | 2026-12-06 23:56:26
 #hide-settings: 1
+vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@109.120.188.1:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&security=reality&sid=3019a6f3ed332ef1&sni=at.staticedge.cloud&type=raw#🇺🇸 США | ip = 109.120.188.1 (CIDR) | 🔥 от ING007
 vless://8619e4c1-0984-4dce-83e3-419e2d7f5079@109.120.189.252:4241?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=eh.vk.com&security=reality&pbk=OCRYYq4e92sQ-wWFRX6WX9pdvuFBWOqybLhpSiv3nFA&sid=111111#🇷🇺 Россия | ip = 109.120.189.252 (CIDR) | 🔥 от ING007
 vless://8619e4c1-0984-4dce-83e3-419e2d7f5079@109.120.189.252:4241?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=OCRYYq4e92sQ-wWFRX6WX9pdvuFBWOqybLhpSiv3nFA&security=reality&sid=111111&sni=eh.vk.com&type=tcp#🇷🇺 Россия | ip = 109.120.189.252 (CIDR) | 🔥 от ING007
 vless://8619e4c1-0984-4dce-83e3-419e2d7f5079@109.120.189.252:4241?security=reality&type=tcp&flow=xtls-rprx-vision&sni=eh.vk.com&pbk=OCRYYq4e92sQ-wWFRX6WX9pdvuFBWOqybLhpSiv3nFA&sid=111111&name=TG%3AYoutubeUnBlockRu#🇷🇺 Россия | ip = 109.120.189.252 (CIDR) | 🔥 от ING007
